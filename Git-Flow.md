@@ -3,10 +3,9 @@
 1. Another user should either approve the PR, reject the PR, or request changes
 1. Then, if the PR was approved, the contributor who submitted the PR should
     1. Merge the PR to the `develop` branch
-    1. Add a commit that updates the version number in `package.json`
+    1. Run `npm version <type> -m <description>` where `<type>` is either "major", "minor", or "patch" and `<description>` is a brief description of the changes in the release. This will bump the version in package.json, commit the change, and tag the commit with the version number and description
+    1. Push the new tag/commit to this repo with `git push origin develop --tags`
     1. Create a PR from `develop` to `master`
     1. Merge the PR to `master`
-    1. Create a tag on the head of the master branch with `git tag -a '1.0.0' -m 'tag description'` where `1.0.0` is the version (without a 'v' prefix) and `tag description` is a description of the changes in the new tag
-    1. Push the new tag to this repo with `git push origin --tags`
-    1. Draft a new release in the Release tab in Github (again without the 'v' prefix)
+    1. Draft a new release in the Release tab in Github (with the 'v' prefix)
     1. Run `npm publish` on the newly updated master branch
