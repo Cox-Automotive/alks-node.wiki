@@ -8,4 +8,4 @@
     1. Create a PR from `develop` to `master`
     1. Merge the PR to `master`
     1. Draft a new release in the Release tab in Github (with the 'v' prefix)
-    1. Run `npm publish` on the newly updated master branch
+    1. Run `npm publish` on the newly updated master branch (EDIT 1/12/2021: A new Github Action workflow has been added for automatically running `npm publish` after a new release has been created on Github. This step will not be needed unless the workflow fails)
